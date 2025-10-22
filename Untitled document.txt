@@ -1,0 +1,33 @@
+﻿GitHub Source Control - Brandon Harmon (bh120)
+
+
+This file explains how I used Git and GitHub for my midterm project.
+
+
+---
+
+
+1. I opened my project folder called BrandonHarmon_midterm.
+2. I started Git in the folder:
+   git init
+3. I added all my files:
+   git add .
+4. I saved (committed) my changes:
+   git commit -m "First commit - Brandon Harmon Midterm Project"
+5. I made a GitHub repository named BrandonHarmon_midterm under my username (bh120).
+6. I connected my computer to that GitHub repo:
+   git remote add origin https://github.com/bh120/BrandonHarmon_midterm.git
+7. I uploaded everything to GitHub:
+   git branch -M main
+   git push -u origin main
+
+
+---
+
+
+Notes:
+- My project includes HTML, CSS, and image files.
+- The CSS uses an external stylesheet and a reset file.
+- Each page has a footer that shows:
+  © 2025 Brandon Harmon | Source Control: Managed via GitHub Repository
+- All files are version-controlled on GitHub.
